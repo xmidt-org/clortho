@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/clortho instead.
 module github.com/xmidt-org/clortho
 
 go 1.27.1
