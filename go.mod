@@ -7,7 +7,7 @@ go 1.27.1
 retract [v0.4.0, v0.4.1]
 
 require (
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 	github.com/xmidt-org/chronon v0.1.15
